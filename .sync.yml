@@ -15,6 +15,7 @@ Rakefile:
       - ubuntu-2604
     openvox:
       - openvox8
+      - openvox9
     keycloak_version:
       - '26.7.5'
       - '26.8.2'
@@ -29,11 +30,27 @@ Rakefile:
       keycloak_version: '26.7.5'
       keycloak_full: 'batch2'
     - set: el9
+      puppet: openvox9
+      keycloak_version: '26.7.5'
+      keycloak_full: 'batch1'
+    - set: el9
+      puppet: openvox9
+      keycloak_version: '26.7.5'
+      keycloak_full: 'batch2'
+    - set: el9
       puppet: openvox8
       keycloak_version: '26.8.2'
       keycloak_full: 'batch1'
     - set: el9
       puppet: openvox8
+      keycloak_version: '26.8.2'
+      keycloak_full: 'batch2'
+    - set: el9
+      puppet: openvox9
+      keycloak_version: '26.8.2'
+      keycloak_full: 'batch1'
+    - set: el9
+      puppet: openvox9
       keycloak_version: '26.8.2'
       keycloak_full: 'batch2'
 .gitignore:
